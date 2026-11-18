@@ -11,6 +11,10 @@
 
 Weiquan Sun, Xiaoqiang Yan, Lirong Sun, Shen Wang, Zongqing Yan, Yuchen Chen, Weijing Yun. "Study on the transverse hardness distribution in strip-induced vibration of the Stand S4 cold rolling mill". *Scientific Reports* 16, article 1392 (2025/2026). DOI: [10.1038/s41598-025-31129-4](https://doi.org/10.1038/s41598-025-31129-4). Europe PMC: [PMC12796278](https://europepmc.org/article/MED/41339736).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 Six supplementary workbooks, one per strip and section, each with one sheet whose first cell reads, for example, Table of Strip 2# operating side Vickers hardness (workbook MOESM1), and columns `Name` (1-200) and `value`:
@@ -227,7 +231,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding). "No Funding."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
